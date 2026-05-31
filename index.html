@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jefferson Meal Point. We Deliver</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Jefferson Meal Point</h1>
+    <p>We Deliver Fresh & Delicious Meals</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home" class="hero">
+    <h2>Order Delicious Food Online</h2>
+    <p>Fast Delivery To Your Location</p>
+    <button onclick="scrollToMenu()">Order Now</button>
+</section>
+
+<section id="menu">
+    <h2>Our Menu</h2>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+            <h3>Burger</h3>
+            <p>Ksh 350</p>
+            <button onclick="addToCart('Burger',350)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza">
+            <h3>Pizza</h3>
+            <p>Ksh 800</p>
+            <button onclick="addToCart('Pizza',800)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Salad">
+            <h3>Salad</h3>
+            <p>Ksh 300</p>
+            <button onclick="addToCart('Salad',300)">Add to Cart</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Chicken">
+            <h3>Chicken Meal</h3>
+            <p>Ksh 600</p>
+            <button onclick="addToCart('Chicken Meal',600)">Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="cart">
+    <h2>Your Order</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: Ksh <span id="total">0</span></h3>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>WhatsApp Support: 0716208541</p>
+
+    <a href="https://wa.me/254716208541" target="_blank" class="whatsapp-btn">
+        Chat on WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Jefferson Meal Point. We Deliver</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
